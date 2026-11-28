@@ -16,7 +16,13 @@
   status: forthcoming
 
 - title: UNSW MATH3701 course notes
-  status: forthcoming
+  status: available
+  description: Personal class notes for MATH3701 at UNSW.
+  files:
+    - label: Class notes (PDF)
+      path: /assets/pdf/course-notes/MATH3701_Class_Notes.pdf
+    - label: LaTeX source (ZIP)
+      path: /assets/pdf/course-notes/MATH3701_Class_Notes.zip
 
 - title: UNSW MATH3611 course notes
   status: forthcoming

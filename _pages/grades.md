@@ -2,50 +2,78 @@
 layout: page
 permalink: /grades/
 title: grades
-description: UNSW course results by level and subject.
+description: UNSW course results and planned courses by subject and level.
 nav: true
 nav_order: 2
 ---
 
 **Cumulative WAM: 90.000** (academic statement dated 16 September 2026).
 
-## Level 1
+## Completed Courses
 
-| Subject     | Code     | Course                      | Mark | Grade |
-| ----------- | -------- | --------------------------- | ---: | :---: |
-| Mathematics | MATH1081 | Discrete Mathematics        |   91 |  HD   |
-| Mathematics | MATH1141 | Higher Mathematics 1A       |   95 |  HD   |
-| Mathematics | MATH1241 | Higher Mathematics 1B       |   96 |  HD   |
-| Computing   | COMP1010 | The Art of Computing        |   75 |  DN   |
-| Economics   | ECON1101 | Microeconomics 1            |   95 |  HD   |
-| Economics   | ECON1102 | Macroeconomics 1            |   77 |  DN   |
-| Languages   | ARTS1480 | French 1                    |   85 |  HD   |
-| Physics     | PHYS1141 | Higher Physics 1A (Special) |    — |  SY   |
-| Physics     | PHYS1241 | Higher Physics 1B (Special) |   72 |  CR   |
-| Science     | SCIF1131 | Skills for Science          |   92 |  HD   |
+### Mathematics
 
-## Level 2
+| Level | Code     | Course                           | Mark | Grade |
+| ----: | -------- | -------------------------------- | ---: | :---: |
+|     1 | MATH1081 | Discrete Mathematics             |   91 |  HD   |
+|     1 | MATH1141 | Higher Mathematics 1A            |   95 |  HD   |
+|     1 | MATH1241 | Higher Mathematics 1B            |   96 |  HD   |
+|     2 | MATH2111 | Higher Several Variable Calculus |   96 |  HD   |
+|     2 | MATH2221 | Higher Differential Equations    |   94 |  HD   |
+|     2 | MATH2601 | Higher Linear Algebra            |   97 |  HD   |
+|     2 | MATH2621 | Higher Complex Analysis          |   93 |  HD   |
+|     2 | MATH2701 | Algebra and Analysis             |   88 |  HD   |
+|     3 | MATH3611 | Higher Analysis                  |   88 |  HD   |
+|     3 | MATH3711 | Higher Algebra                   |   91 |  HD   |
+|     5 | MATH5605 | Functional Analysis              |   99 |  HD   |
 
-| Subject     | Code     | Course                           | Mark | Grade |
-| ----------- | -------- | -------------------------------- | ---: | :---: |
-| Mathematics | MATH2111 | Higher Several Variable Calculus |   96 |  HD   |
-| Mathematics | MATH2221 | Higher Differential Equations    |   94 |  HD   |
-| Mathematics | MATH2601 | Higher Linear Algebra            |   97 |  HD   |
-| Mathematics | MATH2621 | Higher Complex Analysis          |   93 |  HD   |
-| Mathematics | MATH2701 | Algebra and Analysis             |   88 |  HD   |
-| Statistics  | MATH2901 | Higher Theory of Statistics      |   96 |  HD   |
+### Statistics
 
-## Level 3
+| Level | Code     | Course                      | Mark | Grade |
+| ----: | -------- | --------------------------- | ---: | :---: |
+|     2 | MATH2901 | Higher Theory of Statistics |   96 |  HD   |
 
-| Subject     | Code     | Course          | Mark | Grade |
-| ----------- | -------- | --------------- | ---: | :---: |
-| Mathematics | MATH3611 | Higher Analysis |   88 |  HD   |
-| Mathematics | MATH3711 | Higher Algebra  |   91 |  HD   |
+### Computing
 
-## Level 5
+| Level | Code     | Course               | Mark | Grade |
+| ----: | -------- | -------------------- | ---: | :---: |
+|     1 | COMP1010 | The Art of Computing |   75 |  DN   |
 
-| Subject     | Code     | Course              | Mark | Grade |
-| ----------- | -------- | ------------------- | ---: | :---: |
-| Mathematics | MATH5605 | Functional Analysis |   99 |  HD   |
+### Economics
+
+| Level | Code     | Course           | Mark | Grade |
+| ----: | -------- | ---------------- | ---: | :---: |
+|     1 | ECON1101 | Microeconomics 1 |   95 |  HD   |
+|     1 | ECON1102 | Macroeconomics 1 |   77 |  DN   |
+
+### Languages
+
+| Level | Code     | Course   | Mark | Grade |
+| ----: | -------- | -------- | ---: | :---: |
+|     1 | ARTS1480 | French 1 |   85 |  HD   |
+
+### Physics
+
+| Level | Code     | Course                      | Mark | Grade |
+| ----: | -------- | --------------------------- | ---: | :---: |
+|     1 | PHYS1141 | Higher Physics 1A (Special) |    — |  SY   |
+|     1 | PHYS1241 | Higher Physics 1B (Special) |   72 |  CR   |
+
+### Science
+
+| Level | Code     | Course             | Mark | Grade |
+| ----: | -------- | ------------------ | ---: | :---: |
+|     1 | SCIF1131 | Skills for Science |   92 |  HD   |
 
 **Grade key:** HD = High Distinction, DN = Distinction, CR = Credit, SY = Satisfactory.
+
+## Planned Courses
+
+These Term 3, 2026 courses had no results recorded on the 16 September 2026 academic statement.
+
+| Subject     | Level | Code     | Course                                    |
+| ----------- | ----: | -------- | ----------------------------------------- |
+| Mathematics |     3 | MATH3701 | Higher Topology and Differential Geometry |
+| Mathematics |     3 | MATH3856 | Introduction to Data and Machine Learning |
+| Mathematics |     5 | MATH5725 | Galois Theory                             |
+| Computing   |     1 | COMP1511 | Programming Fundamentals                  |

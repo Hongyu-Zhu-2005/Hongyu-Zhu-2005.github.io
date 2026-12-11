@@ -35,9 +35,10 @@ nav_order: 2
 
 ### Computing
 
-| Level | Code     | Course               | Mark | Grade |
-| ----: | -------- | -------------------- | ---: | :---: |
-|     1 | COMP1010 | The Art of Computing |   75 |  DN   |
+| Level | Code     | Course                   | Mark | Grade |
+| ----: | -------- | ------------------------ | ---: | :---: |
+|     1 | COMP1010 | The Art of Computing     |   75 |  DN   |
+|     1 | COMP1511 | Programming Fundamentals |   92 |  HD   |
 
 ### Economics
 
@@ -75,5 +76,3 @@ These Term 3, 2026 courses had no results recorded on the 16 September 2026 acad
 | ----------- | ----: | -------- | ----------------------------------------- |
 | Mathematics |     3 | MATH3701 | Higher Topology and Differential Geometry |
 | Mathematics |     3 | MATH3856 | Introduction to Data and Machine Learning |
-| Mathematics |     5 | MATH5725 | Galois Theory                             |
-| Computing   |     1 | COMP1511 | Programming Fundamentals                  |

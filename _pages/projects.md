@@ -6,6 +6,12 @@ nav: true
 nav_order: 3
 ---
 
+## Honours Project
+
+**Algebraic and Lineage-Preserving Watermarking in Generative AI**
+
+This project asks whether a watermark in AI-generated text or images can preserve a verifiable record of successive edits. It treats edit sequences as a semigroup acting on the watermark space and seeks to characterise which transformations preserve detectable invariants. An information-theoretic analysis will investigate how much watermark information survives repeated stochastic edits and what that implies for detection reliability. The project also explores cryptographic verification of the resulting lineage.
+
 ## Open Quant Sprint
 
 An open-source sprint on reproducible backtesting and look-ahead bias checks for quantitative trading strategies. I contributed a vectorised weekly residual momentum strategy and a study of time-of-day effects.
@@ -14,7 +20,7 @@ An open-source sprint on reproducible backtesting and look-ahead bias checks for
 
 ## UNSW Taste of Research
 
-A research project on modelling metal recovery from spent lithium-ion batteries using deep eutectic solvents. The research plan focuses on how solvent composition and processing conditions affect leaching efficiency, and how predictive modelling can guide experiments.
+This project develops a modelling framework for recovering metals from spent lithium-ion batteries with deep eutectic solvents (DESs). It combines experimental and literature data to relate solvent formulation, physicochemical descriptors and operating conditions to metal-specific leaching efficiency. The planned analysis benchmarks baseline regression against nonlinear models using held-out validation, examines predictive uncertainty and identifies where the models can be applied reliably. The results will inform the selection of solvent formulations and operating conditions for experimental validation.
 
 ## Summer Research
 

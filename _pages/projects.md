@@ -2,64 +2,20 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
-nav: false
+nav: true
 nav_order: 3
-display_categories: [work, fun]
-horizontal: false
 ---
 
-<!-- pages/projects.md -->
-<div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
+## Open Quant Sprint
 
-{% else %}
+An open-source sprint on reproducible backtesting and look-ahead bias checks for quantitative trading strategies. I contributed a vectorised weekly residual momentum strategy and a study of time-of-day effects.
 
-<!-- Display projects without categories -->
+[GitHub repository](https://github.com/Hongyu-Zhu-2005/open-quant-sprint) · [Residual momentum contribution](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/26) · [Time-of-day study](https://github.com/valiyevoktay-cmd/open-quant-sprint/pull/29)
 
-{% assign sorted_projects = site.projects | sort: "importance" %}
+## UNSW Taste of Research
 
-  <!-- Generate cards for each project -->
+A research project on modelling metal recovery from spent lithium-ion batteries using deep eutectic solvents. The research plan focuses on how solvent composition and processing conditions affect leaching efficiency, and how predictive modelling can guide experiments.
 
-{% if page.horizontal %}
+## Summer Research
 
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
-</div>
+Summer research with Daniel Han and Justin Tzou.

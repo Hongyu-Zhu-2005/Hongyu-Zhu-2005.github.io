@@ -23,17 +23,12 @@ nav_order: 2
 |     2 | MATH2601 | Higher Linear Algebra                     |   97 |  HD   |
 |     2 | MATH2621 | Higher Complex Analysis                   |   93 |  HD   |
 |     2 | MATH2701 | Algebra and Analysis                      |   88 |  HD   |
+|     2 | MATH2901 | Higher Theory of Statistics               |   96 |  HD   |
 |     3 | MATH3611 | Higher Analysis                           |   88 |  HD   |
 |     3 | MATH3701 | Higher Topology and Differential Geometry |   87 |  HD   |
 |     3 | MATH3711 | Higher Algebra                            |   91 |  HD   |
 |     3 | MATH3856 | Introduction to Data and Machine Learning |   79 |  DN   |
 |     5 | MATH5605 | Functional Analysis                       |   99 |  HD   |
-
-### Statistics
-
-| Level | Code     | Course                      | Mark | Grade |
-| ----: | -------- | --------------------------- | ---: | :---: |
-|     2 | MATH2901 | Higher Theory of Statistics |   96 |  HD   |
 
 ### Computer Science
 

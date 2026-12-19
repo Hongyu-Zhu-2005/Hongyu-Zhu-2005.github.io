@@ -69,3 +69,9 @@ nav_order: 2
 |     1 | SCIF1131 | Skills for Science |   92 |  HD   |
 
 **Grade key:** HD = High Distinction, DN = Distinction, CR = Credit, SY = Satisfactory.
+
+## Planned Courses
+
+| Subject   | Level | Code     | Course                         | Term             |
+| --------- | ----: | -------- | ------------------------------ | ---------------- |
+| Computing |     2 | COMP2521 | Data Structures and Algorithms | Summer Term 2027 |

@@ -35,7 +35,7 @@ nav_order: 2
 | ----: | -------- | --------------------------- | ---: | :---: |
 |     2 | MATH2901 | Higher Theory of Statistics |   96 |  HD   |
 
-### Computing
+### Computer Science
 
 | Level | Code     | Course                   | Mark | Grade |
 | ----: | -------- | ------------------------ | ---: | :---: |
@@ -72,6 +72,6 @@ nav_order: 2
 
 ## Planned Courses
 
-| Subject   | Level | Code     | Course                         | Term             |
-| --------- | ----: | -------- | ------------------------------ | ---------------- |
-| Computing |     2 | COMP2521 | Data Structures and Algorithms | Summer Term 2027 |
+| Subject          | Level | Code     | Course                         | Term             |
+| ---------------- | ----: | -------- | ------------------------------ | ---------------- |
+| Computer Science |     2 | COMP2521 | Data Structures and Algorithms | Summer Term 2027 |
